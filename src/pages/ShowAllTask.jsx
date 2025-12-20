@@ -2,7 +2,7 @@ import { useContext } from "react";
 import { TaskDataContent } from "../context/TaskContext";
 
 const ShowAllTask = () => {
-  const [tasks] = useContext(TaskDataContent);
+  const [tasks,addTask,deleteTask] = useContext(TaskDataContent);
 
   // If no tasks, show a message
   if (tasks.length === 0) {
@@ -13,6 +13,7 @@ const ShowAllTask = () => {
     );
   }
 
+ 
 
 
   return (
@@ -29,16 +30,22 @@ const ShowAllTask = () => {
           >
             {/* Delete button */}
             <button
-            className="absolute right-3 top-3 text-2xl text-red-500 active:scale-95">
-              x
+            onClick={()=>{deleteTask(i)}}
+            className=" font-bold absolute right-3 top-0 text-2xl text-red-500 active:scale-95">
+              X
             </button>
 
             {/* Task content */}
-            <h1 className="text-2xl font-semibold">{e.task}</h1>
+            <h1 className="text-2xl font-semibold ">{e.task}</h1>
             <p className="mt-2 text-sm md:text-base">{e.desc}</p>
+
+
+            
           </div>
         ))}
+        
       </div>
+      
     </div>
   );
 };

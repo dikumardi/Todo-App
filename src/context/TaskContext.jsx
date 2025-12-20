@@ -5,7 +5,7 @@ export const TaskDataContent = createContext();
 const TaskContext = (props) => {
    
      const [tasks, setTasks] = useState([])
-     
+      
    
         const addTask = (task, desc) => {
    
@@ -13,13 +13,21 @@ const TaskContext = (props) => {
              setTasks([...tasks, NewTask]); 
 
      }
+     
+     const deleteTask=(i) =>{
+      
+      
+      const copytask=[...tasks]
+    copytask.splice(i,1);
+    setTasks(copytask);
+     }
 
 
   
   return (
     <div>
    
-    <TaskDataContent.Provider value={[tasks,addTask]}>
+    <TaskDataContent.Provider value={[tasks,addTask,deleteTask]}>
      {props.children}
     </TaskDataContent.Provider>
     
