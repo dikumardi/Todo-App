@@ -21,8 +21,9 @@ const CreateTask = () => {
         }
 
   return (
-    <div>
-    <div className="  flex flex-col absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2  rounded-3xl ">
+    <div >
+    <div className="bg-gray-100  p-10  flex flex-col absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2  rounded-3xl ">
+    <button onClick={()=>{navigate('/')}} className='absolute top-3 right-7 text-red-600 font-bold'>X</button>
         <h1 className='text-center text-4xl mb-7 whitespace-nowrap'>Add New Task</h1>
 
     <form 

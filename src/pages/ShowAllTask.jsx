@@ -26,7 +26,7 @@ const ShowAllTask = () => {
         {tasks.map((e, i) => (
           <div
             key={i}
-            className="relative p-6 rounded-2xl bg-blue-400 text-white min-w-[250px] max-w-sm w-full"
+            className="relative p-6 rounded-2xl bg-blue-400 text-white min-w-62.5 max-w-sm w-full"
           >
             {/* Delete button */}
             <button
