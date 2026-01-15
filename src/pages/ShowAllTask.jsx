@@ -2,7 +2,7 @@ import { useContext } from "react";
 import { TaskDataContent } from "../context/TaskContext";
 
 const ShowAllTask = () => {
-  const [tasks,addTask,deleteTask] = useContext(TaskDataContent);
+  const [tasks,addTask,deleteTask,setTask] = useContext(TaskDataContent);
 
   // If no tasks, show a message
   if (tasks.length === 0) {
@@ -13,6 +13,10 @@ const ShowAllTask = () => {
     );
   }
 
+
+  const AllClear = () => {
+      setTask([]);
+     }
  
 
 
@@ -45,7 +49,8 @@ const ShowAllTask = () => {
         ))}
         
       </div>
-      
+      <button className=" mt-5  px-5 py-2 border rounded"
+     onClick={AllClear}>Clear All</button>
     </div>
   );
 };

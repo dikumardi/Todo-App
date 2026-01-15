@@ -27,7 +27,7 @@ const TaskContext = (props) => {
   return (
     <div>
    
-    <TaskDataContent.Provider value={[tasks,addTask,deleteTask]}>
+    <TaskDataContent.Provider value={[tasks,addTask,deleteTask,setTasks]}>
      {props.children}
     </TaskDataContent.Provider>
     
